@@ -1,0 +1,300 @@
+ .navbar {
+   --bs-navbar-padding-y: 0rem;
+   padding: var(--bs-navbar-padding-y) var(--bs-navbar-padding-x);
+ }
+
+ .navbar {
+   background-color: transparent !important;
+ }
+
+ .navbar-nav
+ {
+    --bs-nav-link-padding-x: 0;
+    --bs-nav-link-padding-y: 2rem;
+    --bs-nav-link-font-weight: ;
+    --bs-nav-link-color: var(--bs-navbar-color);
+    --bs-nav-link-hover-color: var(--bs-navbar-hover-color);
+    --bs-nav-link-disabled-color: var(--bs-navbar-disabled-color);
+    display: flex
+;
+    flex-direction: column;
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+ /* ============================================================================================== */
+
+ .home .carousel-item img {
+   height: 100vh;
+   object-fit: cover;
+ }
+
+
+
+ .home .carousel-control-prev {
+   position: absolute;
+   left: 0;
+   width: 50px;
+   height: 50px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background: rgba(0, 0, 0, 0.5);
+   transition: 1.2s;
+
+ }
+
+.home .carousel-control-next {
+   position: absolute;
+   left: 0;
+   width: 50px;
+   height: 50px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background: rgba(0, 0, 0, 0.5);
+   transition: 1.2s;
+ }
+
+ .home .carousel-control-prev {
+   top: 44%;
+ }
+
+ .home .carousel-control-next {
+   top: 50%;
+ }
+
+ .home .custom-caption {
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%);
+   position: absolute;
+   text-align: center;
+ }
+
+ .home .custom-caption h5 {
+   font-size: 78px;
+   font-weight: 400;
+ }
+
+
+ .home .custom-caption h5 {
+  font-size: 23px;
+  font-weight: 600;
+}
+
+
+@media (min-width: 576px) {
+  .home .custom-caption h5 {
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 768px) {
+  .home .custom-caption h5 {
+    font-size: 38px;
+  }
+}
+
+
+@media (min-width: 992px) {
+  .home .custom-caption h5 {
+    font-size: 50px;
+  }
+}
+
+
+@media (min-width: 1200px) {
+  .home .custom-caption h5 {
+    font-size: 59px;
+  }
+}
+
+
+@media (min-width: 1400px) {
+  .home .custom-caption h5 {
+    font-size: 69px;
+  }
+}
+/* ============================================================================================= */
+
+ .who button {
+   font-size: 11px;
+   transition-property: all;
+   transition-duration: .2s;
+   background-color: white;
+
+ }
+
+ .who button:hover {
+   background-color: black;
+   color: white;
+ }
+/* ================================================================ */
+ /* قسم الفريق */
+.creatv {
+  text-align: center;
+  margin: 50px 0;
+  padding: 30px 0;
+}
+
+.creatv h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.creatv p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.img-contant .position-relative {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.creatv .row > * {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+
+.img-contant img {
+  transition: transform 0.5s ease;
+}
+
+/* overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 195, 218, 0.9);
+  opacity: 0;
+  transition: 0.5s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* النص تحت */
+  padding: 20px;
+}
+
+.inner:hover .overlay {
+  opacity: 1;
+}
+
+/* الأيكونات */
+.overlay .icon {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.overlay .icon i {
+  color: #fff;
+  font-size: 18px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+
+
+/* النص */
+.overlay .text {
+  color: #fff;
+  font-size: 18px;
+  text-align: left;
+}
+
+
+
+/* ==================================================== */
+ .we-do {
+   padding: 110px;
+   background-color: #6d6b6b;
+ }
+
+
+ li {
+
+   list-style: none;
+ }
+/* ===================================== */
+
+
+
+
+/* ==================== */
+.Cheap .conten {
+  background-color: #fff;
+  border-radius: 1rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.Cheap .gold-card {
+  transform: scale(1.05);
+  z-index: 2;
+  
+}
+/* ============================= */
+
+
+
+
+ .happy .carousel-indicators [data-bs-target] {
+  width: 12px;      
+  height: 12px;     
+  border-radius: 50%; 
+  background-color: #6d6b6b;
+}
+
+.happy .carousel-indicators .active {
+  background-color:rgba(0, 195, 218, 0.9); 
+}
+
+
+
+.happy .carousel-control-prev,
+.happy .carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+  
+}
+
+.happy .carousel-control-prev {
+  left: -50px;
+}
+
+.happy .carousel-control-next {
+  right: -50px; 
+}
+
+.happy .carousel-control-prev i,
+.happy .carousel-control-next i {
+  font-size: 30px;
+  color: #757d8a;
+
+}
+
+.ING{
+  width:120px;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  bottom: 62%;
+
+}
+
+.carousel-inner{
+  overflow: visible;
+  
+}
+ 
+
+
+
